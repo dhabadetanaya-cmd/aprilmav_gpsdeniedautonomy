@@ -1,0 +1,20 @@
+# Python virtual environment and bytecode
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flight & pose logs
+logs/
+*.tlog
+*.tlog.raw
+*.bin
+*.log
+
+# Upstream reference clone (tracked by commit hash in documentation/aprilmav_git_revision.txt)
+src/aprilmav/
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*~

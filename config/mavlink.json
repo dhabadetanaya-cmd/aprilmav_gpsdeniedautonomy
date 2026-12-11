@@ -1,0 +1,7 @@
+{
+  "vision_connection": "udpout:127.0.0.1:14551",
+  "telemetry_connection": "udpin:127.0.0.1:14552",
+  "publish_rate_hz": 10.0,
+  "tag_id": 0,
+  "tag_size_m": 0.090
+}

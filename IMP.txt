@@ -1,0 +1,8 @@
+1ST TERMINAL
+
+mavproxy.py --master=/dev/ttyACM0 --baudrate=57600   --master=udpin:127.0.0.1:14551   --out=udp:10.10.25.94:14550   --cmd="module unload map; module unload console"
+
+TERMINAL 2 
+cd ~/aprilmav_ws
+source .venv/bin/activate
+python scripts/aprilmav_mavlink_node.py
