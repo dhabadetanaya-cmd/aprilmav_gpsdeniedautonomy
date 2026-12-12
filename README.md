@@ -118,3 +118,9 @@ On the bench with the tag visible, verify `VISION NED` coordinates, `att >= 20 H
 ## Current Status
 - **Bench Verification:** `VISION_POSITION_ESTIMATE` NED coordinates and EKF3 external navigation fusion verified on the bench.
 - **Active Flight Testing:** Tuning pre-flight level/RC trims, takeoff procedure (`ALT_HOLD` -> `LOITER`), and tag FOV coverage for reliable indoor hover capture.
+Flight text videos:-
+https://github.com/user-attachments/assets/2b9ce537-029f-4918-acca-2895c7205d9a
+https://github.com/user-attachments/assets/cbafb4a6-6a1f-4125-82a7-09f18e326a1c
+https://github.com/user-attachments/assets/3d480f30-4920-484d-8d97-101b54c81ba1
+
+
