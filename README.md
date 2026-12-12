@@ -12,7 +12,7 @@ Autonomous indoor quadcopter localization and hover control built on **ArduCopte
 | **Companion Computer** | NVIDIA Jetson running DepthAI, OpenCV, `pymavlink`, and MAVProxy (`.venv` at `~/aprilmav_ws/.venv`) |
 | **Vision Sensor** | Luxonis OAK-D Lite mounted downward-facing (`CAM_B` left mono, `640x480` NV12 @ `10 fps`, `fx ≈ 456.3`) |
 | **Fiducial Target** | AprilTag `TAG_36H11`, `ID = 0`, `0.090 m` edge length, flat on floor (top edge aligned to local North `+X` NED / `0 deg` yaw) |
-| **RC Link** | RadioMaster Pocket (internal RF `CRSF`) bound to ExpressLRS receiver wired to `TELEM2` (`SERIAL2`, `SERIAL2_PROTOCOL = 23`) |
+| **RC Link** | RadioMaster Boxer (internal RF `CRSF`) bound to ExpressLRS receiver wired to `TELEM2` (`SERIAL2`, `SERIAL2_PROTOCOL = 23`) |
 
 ---
 
