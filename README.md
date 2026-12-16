@@ -84,7 +84,7 @@ Defines the physical offset of `CAM_B` relative to the drone CG (`camera_forward
 Key vision and indoor navigation settings:
 - `VISO_TYPE = 1` (MAVLink `VISION_POSITION_ESTIMATE`)
 - `VISO_POS_X = 0`, `VISO_POS_Y = 0`, `VISO_POS_Z = 0`
-- `EK3_SRC1_POSXY = 6` (`ExternalNav`), `EK3_SRC1_POSZ = 2` (`Baro`), `EK3_SRC1_YAW = 6` (`ExternalNav`)
+- `EK3_SRC1_POSXY = 6` (`ExternalNav`), `EK3_SRC1_POSZ = 2` (`Rangefinder(1D Lidar)`), `EK3_SRC1_YAW = 6` (`ExternalNav`)
 - `GPS1_TYPE = 0`, `FENCE_ENABLE = 0`, `FS_EKF_ACTION = 2` (fallback to `AltHold`)
 - `SERIAL2_PROTOCOL = 23` (`RCIN` for CRSF/ELRS), `SERIAL4_PROTOCOL = -1`, `RSSI_TYPE = 3`
 
